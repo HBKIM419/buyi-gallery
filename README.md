@@ -1,8 +1,8 @@
 # buyi-gallery
 
-Illustration gallery, 429 images, numbered in order (041–590, some numbers left out). Click a picture to open the full image.
+Illustration gallery, 445 images, numbered in order (041–606, some numbers left out). Click a picture to open the full image.
 
-To add images later, drop numbered JPEGs (for example `591.jpg`) into this folder and add a matching cell to the grid below.
+To add images later, drop numbered JPEGs (for example `607.jpg`) into this folder and add a matching cell to the grid below.
 
 <table>
 <tr><td align="center"><a href="041.jpg"><img src="041.jpg" width="200" alt="041"></a><br>041</td><td align="center"><a href="042.jpg"><img src="042.jpg" width="200" alt="042"></a><br>042</td><td align="center"><a href="043.jpg"><img src="043.jpg" width="200" alt="043"></a><br>043</td><td align="center"><a href="044.jpg"><img src="044.jpg" width="200" alt="044"></a><br>044</td></tr>
@@ -112,5 +112,9 @@ To add images later, drop numbered JPEGs (for example `591.jpg`) into this folde
 <tr><td align="center"><a href="578.jpg"><img src="578.jpg" width="200" alt="578"></a><br>578</td><td align="center"><a href="579.jpg"><img src="579.jpg" width="200" alt="579"></a><br>579</td><td align="center"><a href="580.jpg"><img src="580.jpg" width="200" alt="580"></a><br>580</td><td align="center"><a href="581.jpg"><img src="581.jpg" width="200" alt="581"></a><br>581</td></tr>
 <tr><td align="center"><a href="582.jpg"><img src="582.jpg" width="200" alt="582"></a><br>582</td><td align="center"><a href="583.jpg"><img src="583.jpg" width="200" alt="583"></a><br>583</td><td align="center"><a href="584.jpg"><img src="584.jpg" width="200" alt="584"></a><br>584</td><td align="center"><a href="585.jpg"><img src="585.jpg" width="200" alt="585"></a><br>585</td></tr>
 <tr><td align="center"><a href="586.jpg"><img src="586.jpg" width="200" alt="586"></a><br>586</td><td align="center"><a href="587.jpg"><img src="587.jpg" width="200" alt="587"></a><br>587</td><td align="center"><a href="588.jpg"><img src="588.jpg" width="200" alt="588"></a><br>588</td><td align="center"><a href="589.jpg"><img src="589.jpg" width="200" alt="589"></a><br>589</td></tr>
-<tr><td align="center"><a href="590.jpg"><img src="590.jpg" width="200" alt="590"></a><br>590</td></tr>
+<tr><td align="center"><a href="590.jpg"><img src="590.jpg" width="200" alt="590"></a><br>590</td><td align="center"><a href="591.jpg"><img src="591.jpg" width="200" alt="591"></a><br>591</td><td align="center"><a href="592.jpg"><img src="592.jpg" width="200" alt="592"></a><br>592</td><td align="center"><a href="593.jpg"><img src="593.jpg" width="200" alt="593"></a><br>593</td></tr>
+<tr><td align="center"><a href="594.jpg"><img src="594.jpg" width="200" alt="594"></a><br>594</td><td align="center"><a href="595.jpg"><img src="595.jpg" width="200" alt="595"></a><br>595</td><td align="center"><a href="596.jpg"><img src="596.jpg" width="200" alt="596"></a><br>596</td><td align="center"><a href="597.jpg"><img src="597.jpg" width="200" alt="597"></a><br>597</td></tr>
+<tr><td align="center"><a href="598.jpg"><img src="598.jpg" width="200" alt="598"></a><br>598</td><td align="center"><a href="599.jpg"><img src="599.jpg" width="200" alt="599"></a><br>599</td><td align="center"><a href="600.jpg"><img src="600.jpg" width="200" alt="600"></a><br>600</td><td align="center"><a href="601.jpg"><img src="601.jpg" width="200" alt="601"></a><br>601</td></tr>
+<tr><td align="center"><a href="602.jpg"><img src="602.jpg" width="200" alt="602"></a><br>602</td><td align="center"><a href="603.jpg"><img src="603.jpg" width="200" alt="603"></a><br>603</td><td align="center"><a href="604.jpg"><img src="604.jpg" width="200" alt="604"></a><br>604</td><td align="center"><a href="605.jpg"><img src="605.jpg" width="200" alt="605"></a><br>605</td></tr>
+<tr><td align="center"><a href="606.jpg"><img src="606.jpg" width="200" alt="606"></a><br>606</td></tr>
 </table>
