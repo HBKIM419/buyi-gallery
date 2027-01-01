@@ -1,8 +1,8 @@
 # buyi-gallery
 
-Illustration gallery, 389 images, numbered in order (041–445, some numbers left out). Click a picture to open the full image.
+Illustration gallery, 397 images, numbered in order (041–453, some numbers left out). Click a picture to open the full image.
 
-To add images later, drop numbered JPEGs (for example `446.jpg`) into this folder and add a matching cell to the grid below.
+To add images later, drop numbered JPEGs (for example `454.jpg`) into this folder and add a matching cell to the grid below.
 
 <table>
 <tr><td align="center"><a href="041.jpg"><img src="041.jpg" width="200" alt="041"></a><br>041</td><td align="center"><a href="042.jpg"><img src="042.jpg" width="200" alt="042"></a><br>042</td><td align="center"><a href="043.jpg"><img src="043.jpg" width="200" alt="043"></a><br>043</td><td align="center"><a href="044.jpg"><img src="044.jpg" width="200" alt="044"></a><br>044</td></tr>
@@ -102,5 +102,7 @@ To add images later, drop numbered JPEGs (for example `446.jpg`) into this folde
 <tr><td align="center"><a href="432.jpg"><img src="432.jpg" width="200" alt="432"></a><br>432</td><td align="center"><a href="433.jpg"><img src="433.jpg" width="200" alt="433"></a><br>433</td><td align="center"><a href="434.jpg"><img src="434.jpg" width="200" alt="434"></a><br>434</td><td align="center"><a href="435.jpg"><img src="435.jpg" width="200" alt="435"></a><br>435</td></tr>
 <tr><td align="center"><a href="436.jpg"><img src="436.jpg" width="200" alt="436"></a><br>436</td><td align="center"><a href="438.jpg"><img src="438.jpg" width="200" alt="438"></a><br>438</td><td align="center"><a href="439.jpg"><img src="439.jpg" width="200" alt="439"></a><br>439</td><td align="center"><a href="440.jpg"><img src="440.jpg" width="200" alt="440"></a><br>440</td></tr>
 <tr><td align="center"><a href="441.jpg"><img src="441.jpg" width="200" alt="441"></a><br>441</td><td align="center"><a href="442.jpg"><img src="442.jpg" width="200" alt="442"></a><br>442</td><td align="center"><a href="443.jpg"><img src="443.jpg" width="200" alt="443"></a><br>443</td><td align="center"><a href="444.jpg"><img src="444.jpg" width="200" alt="444"></a><br>444</td></tr>
-<tr><td align="center"><a href="445.jpg"><img src="445.jpg" width="200" alt="445"></a><br>445</td></tr>
+<tr><td align="center"><a href="445.jpg"><img src="445.jpg" width="200" alt="445"></a><br>445</td><td align="center"><a href="446.jpg"><img src="446.jpg" width="200" alt="446"></a><br>446</td><td align="center"><a href="447.jpg"><img src="447.jpg" width="200" alt="447"></a><br>447</td><td align="center"><a href="448.jpg"><img src="448.jpg" width="200" alt="448"></a><br>448</td></tr>
+<tr><td align="center"><a href="449.jpg"><img src="449.jpg" width="200" alt="449"></a><br>449</td><td align="center"><a href="450.jpg"><img src="450.jpg" width="200" alt="450"></a><br>450</td><td align="center"><a href="451.jpg"><img src="451.jpg" width="200" alt="451"></a><br>451</td><td align="center"><a href="452.jpg"><img src="452.jpg" width="200" alt="452"></a><br>452</td></tr>
+<tr><td align="center"><a href="453.jpg"><img src="453.jpg" width="200" alt="453"></a><br>453</td></tr>
 </table>
